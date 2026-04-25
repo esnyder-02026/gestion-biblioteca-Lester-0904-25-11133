@@ -10,7 +10,7 @@ public class Libro {
     private String autor;
     private int yearPublicacion;
 
-    // Constructor con validaciones
+   
     public Libro(String titulo, String autor, int yearPublicacion) {
         if (titulo == null || titulo.trim().isEmpty()) {
             throw new IllegalArgumentException("El título no puede ser null ni vacío");
@@ -27,7 +27,7 @@ public class Libro {
         this.yearPublicacion = yearPublicacion;
     }
 
-    // Getters
+    
     public String getTitulo() {
         return titulo;
     }
@@ -40,7 +40,7 @@ public class Libro {
         return yearPublicacion;
     }
 
-    // Método de lógica de negocio
+    
     public boolean esAntiguo() {
         return this.yearPublicacion < 2000;
     }
