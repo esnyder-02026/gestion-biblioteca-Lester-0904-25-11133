@@ -16,9 +16,9 @@ public class Main {
         Biblioteca miBiblioteca = new Biblioteca();
 
         // 2. Agregar al menos 3 libros válidos
-        miBiblioteca.agregarLibro(new Libro("Cien años de soledad", "Gabriel García Márquez", 1967));
+        miBiblioteca.agregarLibro(new Libro("Cien meses de soledad", "Gabriel Garcia Marquez", 1967));
         miBiblioteca.agregarLibro(new Libro("Don Quijote de la Mancha", "Miguel de Cervantes", 1605));
-        miBiblioteca.agregarLibro(new Libro("El Principito", "Antoine de Saint-Exupéry", 1943));
+        miBiblioteca.agregarLibro(new Libro("El Principito", "Antoine de Saint-Exupery", 1943));
 
         // 3. Intentar agregar 1 libro inválido con try-catch
         try {
@@ -34,7 +34,7 @@ public class Main {
         List<Libro> lista = miBiblioteca.obtenerLibros();
         for (Libro l : lista) {
             String antiguo = l.esAntiguo() ? "(Es antiguo)" : "(Es moderno)";
-            System.out.println("Título: " + l.getTitulo() + " | Autor: " + l.getAutor() + " | Año: " + l.getYearPublicacion() + " " + antiguo);
+            System.out.println("Titulo: " + l.getTitulo() + " | Autor: " + l.getAutor() + " | Año: " + l.getYearPublicacion() + " " + antiguo);
         }
 
         // 5. Buscar un libro por título
